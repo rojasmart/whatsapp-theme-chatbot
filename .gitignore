@@ -20,3 +20,5 @@ coverage/
 *.sublime-workspace
 *.sublime-project
 storage/images/
+.wwebjs_auth
+.wwebjs_cache
